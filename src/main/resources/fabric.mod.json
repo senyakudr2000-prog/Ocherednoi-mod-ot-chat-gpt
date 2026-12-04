@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "glados_ai",
+  "version": "${version}",
+  "name": "GLaDOS AI",
+  "description": "AI companion for Minecraft 1.21.1.",
+  "authors": ["senyakudr2000-prog"],
+  "environment": "client",
+  "entrypoints": { "client": ["dev.senyakudr.glados.GladosClient"] },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "~1.21.1", "java": ">=21", "fabric-api": "*" }
+}
